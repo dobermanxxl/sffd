@@ -277,7 +277,8 @@ def render_endcard(n, h_in):
     lines = [
         (FONT_SEMI, 30, track("PRESENTED BY"), 560, GOLD, 0.00, 20),
         (FONT_BLACK, 96, "TODD GOFORTH", 606, "#FFFFFF", 0.10, 30),
-        (FONT_MED, 34, "DRE #02082732", 724, "#ECE6DA", 0.25, 20),
+        (FONT_BOLD, 36, track("STRATEGY IN REAL ESTATE"), 722, "#FFFFFF", 0.25, 20),
+        (FONT_MED, 32, "DRE #02082732", 776, "#ECE6DA", 0.32, 20),
         (FONT_BOLD, 50, "1183 Blue Lake Way", 880, "#FFFFFF", 0.55, 24),
         (FONT_MED, 36, "Concord, CA 94521", 944, "#ECE6DA", 0.65, 24),
         (FONT_SEMI, 32, "3 BD   |   3 BA   |   2,313 SQ FT   |   POOL", 1032, "#FFFFFF", 0.85, 20),
@@ -294,7 +295,7 @@ def render_endcard(n, h_in):
             f"shadowcolor=black@0.4:shadowx=0:shadowy=3")
     g1 = f"min(1,max(0,(t-{t0+0.40:.3f})*4))"
     g2 = f"min(1,max(0,(t-{t0+1.05:.3f})*4))"
-    draws.append(f"drawbox=x='{W//2}-90*{g1}':y=800:w='max(1,180*{g1})':h=3:"
+    draws.append(f"drawbox=x='{W//2}-90*{g1}':y=836:w='max(1,180*{g1})':h=3:"
                  f"color={GOLD}@0.9:t=fill:enable='gte(t,{t0+0.40:.3f})'")
     draws.append(f"drawbox=x='{W//2}-90*{g2}':y=1150:w='max(1,180*{g2})':h=3:"
                  f"color={GOLD}@0.9:t=fill:enable='gte(t,{t0+1.05:.3f})'")

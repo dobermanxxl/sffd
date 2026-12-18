@@ -50,11 +50,10 @@ FOR SALE · CONCORD, CA / **JUST LISTED** / 1183 Blue Lake Way / Concord, CA 945
 3 BD | 3 BA | 2,313 SQ FT | POOL / **$1,099,000**
 
 ## End card
-PRESENTED BY / **TODD GOFORTH** / DRE #02082732 / 1183 Blue Lake Way / Concord, CA 94521 /
+PRESENTED BY / **TODD GOFORTH** / STRATEGY IN REAL ESTATE / DRE #02082732 / 1183 Blue Lake Way / Concord, CA 94521 /
 3 BD | 3 BA | 2,313 SQ FT | POOL / 10,454 SQ FT LOT / **$1,099,000** / DM FOR A PRIVATE TOUR
 
-⚠️ **Brokerage name still missing.** California requires it on listing
-advertising next to the DRE number.
+Brokerage and DRE number shown together, as California requires on listing advertising.
 
 ## Reserve clips (not used)
 `143221` `143326` `143343` `143402` `143444` `143504` `143608` `143846` `143916`
